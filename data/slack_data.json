@@ -1,0 +1,31 @@
+{
+  "channels": [
+    {
+      "id": "C001",
+      "name": "general",
+      "members": []
+    },
+    {
+      "id": "C002",
+      "name": "engineering",
+      "members": []
+    },
+    {
+      "id": "C003",
+      "name": "product",
+      "members": []
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "channel": "#all-mcp-learning",
+      "text": "Happy Republic Day to everyone! Let's take a moment to appreciate our nation's journey and the values that define us. Feel free to share your thoughts and any interesting facts you know about this day.",
+      "user": "assistant",
+      "timestamp": "2026-02-06T15:19:56.957007",
+      "thread_ts": null,
+      "reactions": []
+    }
+  ],
+  "users": []
+}

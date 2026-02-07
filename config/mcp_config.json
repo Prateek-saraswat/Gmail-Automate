@@ -1,0 +1,37 @@
+{
+  "mcpServers": {
+    "calendar": {
+      "command": "python",
+      "args": ["-m", "src.mcp.calendar_mcp"],
+      "env": {
+        "CALENDAR_DATA_PATH": "data/calendar_data.json"
+      }
+    },
+    "email": {
+      "command": "python",
+      "args": ["-m", "src.mcp.email_mcp"],
+      "env": {
+        "EMAIL_DATA_PATH": "data/email_data.json"
+      }
+    },
+    "slack": {
+      "command": "python",
+      "args": ["-m", "src.mcp.slack_mcp"],
+      "env": {
+        "SLACK_DATA_PATH": "data/slack_data.json"
+      }
+    },
+    "tasks": {
+      "command": "python",
+      "args": ["-m", "src.mcp.tasks_mcp"],
+      "env": {
+        "TASKS_DATA_PATH": "data/tasks_data.json"
+      }
+    },
+    "memory": {
+      "command": "python",
+      "args": ["-m", "src.mcp.memory_mcp"],
+      "env": {}
+    }
+  }
+}

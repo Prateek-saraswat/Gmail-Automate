@@ -1,0 +1,237 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Work+Sans:wght@400;600&display=swap");
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: local("Space Grotesk");
+}
+
+:root {
+  --bg: #f4f0ea;
+  --ink: #1e1b16;
+  --accent: #2f5d62;
+  --panel: #fffdf8;
+  --border: #e4ded6;
+  --soft: #f7f2e9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Work Sans", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at top left, #efe7da, #f8f5ef);
+}
+
+.app {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 24px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 16px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0 8px;
+}
+
+.tabs button {
+  background: #dfe7e4;
+  color: #1e1b16;
+}
+
+.tabs button.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.status {
+  margin: 4px 0 0;
+  color: #6b6257;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+}
+
+button#logoutBtn {
+  background: #8c3a3a;
+}
+
+.layout {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 16px;
+  min-height: 560px;
+}
+
+.sidebar,
+.detail {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: white;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.toolbar {
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  gap: 8px;
+  background: var(--soft);
+}
+
+.mail-list {
+  overflow-y: auto;
+}
+
+.mail-row {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.mail-row.active {
+  background: #e9f0ee;
+}
+
+.from {
+  font-weight: 600;
+}
+
+.subject {
+  margin-top: 2px;
+}
+
+.snippet {
+  color: #6b6257;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.detail {
+  padding: 16px;
+}
+
+.detail h2 {
+  margin-top: 0;
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.meta {
+  margin-bottom: 12px;
+  color: #6b6257;
+}
+
+.raw {
+  background: #f3f1ec;
+  padding: 12px;
+  border-radius: 10px;
+  overflow: auto;
+  font-size: 12px;
+}
+
+.compose {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: white;
+  padding: 16px;
+  display: grid;
+  gap: 10px;
+}
+
+.compose input,
+.compose textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  font-family: inherit;
+}
+
+.compose textarea {
+  min-height: 140px;
+}
+
+.hint {
+  color: #6b6257;
+  font-size: 12px;
+}
+
+.divider {
+  height: 1px;
+  background: var(--border);
+  margin: 12px 0;
+}
+
+.query-result {
+  background: #f3f1ec;
+  padding: 10px;
+  border-radius: 10px;
+  min-height: 80px;
+  font-size: 12px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: grid;
+  place-items: center;
+  z-index: 50;
+}
+
+.modal {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  width: min(600px, 90vw);
+  max-height: 80vh;
+  overflow: auto;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.empty {
+  padding: 16px;
+  color: #6b6257;
+}

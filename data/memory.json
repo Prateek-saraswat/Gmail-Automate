@@ -1,0 +1,150 @@
+{
+  "user_profile": {
+    "name": "User",
+    "email": "user@example.com",
+    "preferences": {},
+    "work_style": {}
+  },
+  "frequent_contacts": {
+    "yyashkumar8@gmail.com": {
+      "name": "yyashkumar8",
+      "contact_count": 2,
+      "last_contacted": "2026-02-06T15:51:41.139554",
+      "context": ""
+    },
+    "rahulreekhadi87@gmail.com": {
+      "name": "rahulreekhadi87",
+      "contact_count": 1,
+      "last_contacted": "2026-02-06T15:58:36.387872",
+      "context": ""
+    }
+  },
+  "ongoing_projects": [],
+  "goals": [],
+  "preferences": {
+    "communication_style": "professional",
+    "meeting_preferences": {},
+    "task_preferences": {}
+  },
+  "learned_patterns": {
+    "scheduling": [],
+    "email_patterns": [],
+    "common_phrases": []
+  },
+  "context_history": [
+    {
+      "type": "tool_call_send_slack_message",
+      "data": {
+        "tool": "send_slack_message",
+        "inputs": {
+          "channel": "#all-mcp-learning",
+          "text": "Happy Republic Day to everyone! Let's take a moment to appreciate our nation's journey and the values that define us. Feel free to share your thoughts and any interesting facts you know about this day."
+        },
+        "success": true
+      },
+      "timestamp": "2026-02-06T15:19:56.957904"
+    },
+    {
+      "type": "tool_call_draft_email",
+      "data": {
+        "tool": "draft_email",
+        "inputs": {
+          "body": "Dear Yash,\n\nI hope this email finds you well. As Republic Day approaches, I wanted to reach out and share our plans for celebrating this significant day.\n\nWe're organizing a special event to commemorate the occasion, featuring cultural performances, speeches, and a flag-hoisting ceremony. It's a great opportunity for us to come together and pay tribute to the founding of our Republic and reflect on the values that define our nation.\n\nI warmly invite you to join us in these celebrations. It will be an occasion to remember, honoring our shared heritage and looking forward to our future with hope and unity.\n\nPlease let me know if you will be able to attend. We're looking forward to celebrating with you.\n\nBest regards,\n\n[Your Name]",
+          "subject": "Join Us in Celebrating Republic Day",
+          "to": [
+            "yyashkumar8@gmail.com"
+          ]
+        },
+        "success": true
+      },
+      "timestamp": "2026-02-06T15:39:15.460192"
+    },
+    {
+      "type": "tool_call_send_email",
+      "data": {
+        "tool": "send_email",
+        "inputs": {
+          "email_id": "r5225206872103684883"
+        },
+        "success": true
+      },
+      "timestamp": "2026-02-06T15:39:47.260656"
+    },
+    {
+      "type": "tool_call_draft_email",
+      "data": {
+        "tool": "draft_email",
+        "inputs": {
+          "body": "Dear Yash,\n\nI am thrilled to share some exciting news with you. After a careful review of your contributions and achievements over the past year, we are delighted to announce that you have been promoted to the position of Senior AI/ML Engineer. This promotion is a testament to your hard work, dedication, and the significant impact you've had on our projects and the team.\n\nWith this new role, I'm pleased to inform you that your salary has been increased to $70,000 per month. This adjustment reflects our appreciation for your expertise, commitment, and the value you bring to our organization.\n\nCongratulations on this well-deserved promotion! We are confident in your abilities to continue contributing to our success and look forward to supporting your further growth in this new capacity.\n\nPlease feel free to reach out if you have any questions or if you'd like to discuss your new role in more detail.\n\nWishing you continued success in your career.\n\nBest regards,\n\n[Your Name]",
+          "subject": "Congratulations on Your Promotion to Senior AI/ML Engineer!",
+          "to": [
+            "yyashkumar8@gmail.com"
+          ]
+        },
+        "success": true
+      },
+      "timestamp": "2026-02-06T15:51:41.141121"
+    },
+    {
+      "type": "tool_call_send_email",
+      "data": {
+        "tool": "send_email",
+        "inputs": {
+          "email_id": "r-6114170603642609062"
+        },
+        "success": true
+      },
+      "timestamp": "2026-02-06T15:52:04.341053"
+    },
+    {
+      "type": "tool_call_draft_email",
+      "data": {
+        "tool": "draft_email",
+        "inputs": {
+          "body": "Dear Rahul,\n\nI hope this message finds you well. It brings me immense pleasure to convey some exceptional news about your career progression with us at Excellence Technologies.\n\nAfter a detailed review of your contributions, dedication, and impact on our projects, we are delighted to announce your promotion to Senior AI/ML Engineer. This new role is a testimony to your unwavering commitment and exceptional skills in the field of artificial intelligence and machine learning.\n\nWith your new position, comes an exciting salary increment. We are pleased to inform you that your monthly remuneration has been increased to 60,000 Rupees. This adjustment is reflective of the high regard we have for your skill set and the substantial contributions we foresee you bringing to our team in this elevated capacity.\n\nCongratulations on this well-deserved advancement. We believe this new role will offer you more opportunities to leverage your expertise and make significant impacts. We look forward to your continued success and contributions to Excellence Technologies.\n\nShould you have any questions or wish to discuss your new role in further detail, please feel free to reach out.\n\nBest regards,\n\n[Your Name]",
+          "subject": "Your Promotion to Senior AI/ML Engineer at Excellence Technologies",
+          "to": [
+            "rahulreekhadi87@gmail.com"
+          ]
+        },
+        "success": true
+      },
+      "timestamp": "2026-02-06T15:58:36.390274"
+    },
+    {
+      "type": "tool_call_send_email",
+      "data": {
+        "tool": "send_email",
+        "inputs": {
+          "email_id": "r2756515947503177805"
+        },
+        "success": true
+      },
+      "timestamp": "2026-02-06T15:58:51.395689"
+    },
+    {
+      "type": "tool_call_delete_email",
+      "data": {
+        "tool": "delete_email",
+        "inputs": {
+          "email_id": "r2756515947503177805"
+        },
+        "success": false
+      },
+      "timestamp": "2026-02-06T15:59:53.864321"
+    },
+    {
+      "type": "tool_call_delete_email",
+      "data": {
+        "tool": "delete_email",
+        "inputs": {
+          "email_id": "r2756515947503177805"
+        },
+        "success": false
+      },
+      "timestamp": "2026-02-06T16:00:21.608111"
+    }
+  ],
+  "created_at": "2026-02-06T15:18:18.324907",
+  "last_updated": "2026-02-06T16:00:21.608135"
+}

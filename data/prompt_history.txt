@@ -1,0 +1,72 @@
+
+# 2026-02-06 15:03:16.541455
++Schedule a meeting with yyashkumar8@gmail.com tomorrow at 2pm about Q1 planning
+
+# 2026-02-06 15:04:05.079690
++Schedule a meeting with team@company.com tomorrow at 2pm about project review
+
+# 2026-02-06 15:15:53.819320
++quit
+
+# 2026-02-06 15:16:04.967199
++help
+
+# 2026-02-06 15:16:27.697420
++Show my recent emails
+
+# 2026-02-06 15:18:15.192166
++quit
+
+# 2026-02-06 15:18:25.909301
++Show my recent emails
+
+# 2026-02-06 15:18:50.308482
++What meetings do I have this week?
+
+# 2026-02-06 15:19:51.161557
++Send a message to #all-mcp-learning about republic day
+
+# 2026-02-06 15:22:47.511728
++quit
+
+# 2026-02-06 15:39:08.134744
++Draft an email to yyashkumar8@gmail.com about the republic day
+
+# 2026-02-06 15:39:44.676440
++send this email to yyashkumar8@gmail.com
+
+# 2026-02-06 15:43:59.524667
++summarize me the last email of manish kumar what that gmail was about
+
+# 2026-02-06 15:51:34.415111
++send and email to yyashkumar8@gmail.com about he has been promoted to Senior AI/ML engineer and his salary has been increase to 70,000 per month
+
+# 2026-02-06 15:52:02.071344
++yes send it
+
+# 2026-02-06 15:54:47.709078
++ok fetch all the email sent to yyashkumar8@gmail.com ans show me as it is
+
+# 2026-02-06 15:55:03.304016
++yes try agin 
+
+# 2026-02-06 15:58:25.868608
++send an mail to rahulreekhadi87@gmail.com about his promotion in excelence tecnologies to senior ai/ml engineer and his salary has been increase to 60000 rupees
+
+# 2026-02-06 15:58:47.874178
++yes send it
+
+# 2026-02-06 15:59:48.996898
++delete the gmail sent to rahulreekhadi87@gmail.com
+
+# 2026-02-06 16:00:17.560442
++no delete it from my gmail box
+
+# 2026-02-06 16:03:14.473581
++fetch top 100 mails form my gmail
+
+# 2026-02-06 16:05:55.135089
++in detail tell me what 30 th gmail was about.
+
+# 2026-02-06 16:09:03.460671
++quit

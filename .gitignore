@@ -1,0 +1,89 @@
+# =========================
+# React / Frontend
+# =========================
+
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# build output
+build/
+dist/
+
+# environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# cache
+.cache/
+.eslintcache
+
+# testing
+coverage/
+
+# optional
+*.log
+# =========================
+# Python / FastAPI
+# =========================
+
+# python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# virtual environment
+venv/
+env/
+.venv/
+
+# environment variables
+.env
+.env.*
+
+# logs
+*.log
+
+# database
+*.sqlite3
+
+# migrations (optional)
+alembic/versions/*.pyc
+
+# test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+credential.json
+data/gmail_token.json
+data/calendar_token.json
+.env
